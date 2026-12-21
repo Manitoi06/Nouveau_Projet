@@ -1,0 +1,30 @@
+ALGORITHME
+VARIABLES
+  n EST_DU_TYPE NOMBRE
+  i EST_DU_TYPE NOMBRE
+  j EST_DU_TYPE NOMBRE
+  temp EST_DU_TYPE NOMBRE
+  notes EST_DU_TYPE LISTE
+DEBUT_ALGORITHME
+  LIRE n
+  POUR i ALLANT_DE 0 A n-1
+    DEBUT_POUR
+    LIRE notes[i]
+    FIN_POUR
+  POUR i ALLANT_DE 0 A n-2
+    DEBUT_POUR
+    POUR j ALLANT_DE 0 A n-2-i
+      DEBUT_POUR
+      SI (notes[j] > notes[j+1]) ALORS
+        DEBUT_SI
+        temp PREND_LA_VALEUR notes[j]
+        notes[j] PREND_LA_VALEUR notes[j+1]
+        notes[j+1] PREND_LA_VALEUR temp
+        FIN_SI
+      FIN_POUR
+    FIN_POUR
+  POUR i ALLANT_DE 0 A n-1
+    DEBUT_POUR
+    AFFICHER notes[i]
+    FIN_POUR
+FIN_ALGORITHME
